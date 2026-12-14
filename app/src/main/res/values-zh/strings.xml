@@ -1,0 +1,733 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Next File</string>
+    <string name="app_full_name">Next File 文件管理器</string>
+
+    <!-- 导航 -->
+    <string name="nav_files">文件</string>
+    <string name="nav_favorites">收藏</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- 存储 -->
+    <string name="storage_internal">内部存储</string>
+    <string name="storage_roots">存储</string>
+
+    <!-- 工具栏操作 -->
+    <string name="action_clear_input">清空</string>
+    <string name="action_menu">更多选项</string>
+    <string name="action_refresh">刷新</string>
+    <string name="action_new_folder">新建文件夹</string>
+    <string name="action_sort">排序</string>
+    <string name="action_view">显示方式</string>
+    <string name="action_paste">粘贴</string>
+    <string name="action_dual_pane">双栏模式</string>
+    <string name="action_single_pane">单栏模式</string>
+    <string name="action_show_hidden">显示隐藏文件</string>
+    <string name="action_hide_hidden">隐藏隐藏文件</string>
+    <string name="action_up">上一级</string>
+    <string name="action_back">返回</string>
+
+    <!-- 排序 -->
+    <string name="sort_name">名称</string>
+    <string name="sort_size">大小</string>
+    <string name="sort_date">日期</string>
+    <string name="sort_type">类型</string>
+    <string name="sort_asc">升序</string>
+    <string name="sort_desc">降序</string>
+    <string name="sort_dialog_title">排序方式</string>
+
+    <!-- 视图 -->
+    <string name="view_list">列表视图</string>
+    <string name="view_grid">网格视图</string>
+
+    <!-- 对话框 -->
+    <string name="btn_cancel">取消</string>
+    <string name="action_clear_selection">取消</string>
+    <string name="btn_ok">确定</string>
+    <string name="btn_create">创建</string>
+    <string name="btn_save">保存</string>
+    <string name="new_folder_title">新建文件夹</string>
+    <string name="new_folder_hint">文件夹名称</string>
+    <string name="rename_title">重命名</string>
+    <string name="rename_hint">新名称</string>
+    <string name="delete_confirm_title">删除</string>
+    <string name="delete_confirm_message">确定删除选中的 %1$d 个项目吗？此操作不可撤销。</string>
+    <string name="favorite_remove_message">将该文件从收藏中移除？</string>
+    <string name="btn_delete">删除</string>
+
+    <!-- 文件操作 -->
+    <string name="action_copy">复制</string>
+    <string name="action_cut">剪切</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_share">分享</string>
+    <string name="action_properties">属性</string>
+    <string name="action_add_favorite">加入收藏</string>
+    <string name="action_remove_favorite">取消收藏</string>
+    <string name="action_copy_to_other">复制到另一栏</string>
+    <string name="action_move_to_other">移动到另一栏</string>
+    <string name="item_selected_count">已选 %1$d 项</string>
+
+    <!-- 提示消息 -->
+    <string name="msg_copy_success">复制成功</string>
+    <string name="msg_move_success">移动成功</string>
+    <string name="msg_paste_done">粘贴完成</string>
+    <string name="msg_delete_success">删除成功</string>
+    <string name="msg_delete_failed">部分项目删除失败</string>
+    <string name="msg_operation_failed">操作失败</string>
+    <string name="msg_no_app">没有应用可以打开此文件</string>
+    <string name="msg_created">创建成功</string>
+    <string name="msg_rename_failed">重命名失败</string>
+    <string name="msg_create_failed">创建失败</string>
+    <string name="msg_name_invalid">名称无效</string>
+    <string name="msg_target_exists">已存在同名文件</string>
+    <string name="msg_same_folder">两栏在同一文件夹</string>
+
+    <!-- 传输 -->
+    <string name="transfer_copying">正在复制</string>
+    <string name="transfer_moving">正在移动</string>
+    <string name="transfer_cancel">取消</string>
+    <string name="transfer_cancelled">操作已取消</string>
+    <string name="transfer_skipped_all">已跳过 %1$d 个同名文件或文件夹</string>
+    <string name="transfer_skipped_partial">完成 %1$d 个，跳过 %2$d 个</string>
+    <string name="transfer_failed_partial">完成 %1$d 个，失败 %2$d 个：%3$s</string>
+
+    <!-- 浏览状态 -->
+    <string name="empty_folder">此文件夹为空</string>
+    <string name="loading">加载中…</string>
+
+    <!-- 属性 -->
+    <string name="properties_title">属性</string>
+    <string name="prop_name">名称</string>
+    <string name="prop_path">路径</string>
+    <string name="prop_size">大小</string>
+    <string name="prop_type">类型</string>
+    <string name="prop_date">修改时间</string>
+    <string name="prop_count">项目数</string>
+    <string name="prop_items">%1$d 个项目</string>
+    <string name="prop_calculating">正在计算…</string>
+
+    <!-- 文件类型 -->
+    <string name="type_folder">文件夹</string>
+    <string name="type_image">图片</string>
+    <string name="type_video">视频</string>
+    <string name="type_audio">音频</string>
+    <string name="type_archive">压缩包</string>
+    <string name="zip_extract_all">全部解压</string>
+    <string name="zip_extract">解压</string>
+    <string name="zip_extracting">正在解压…</string>
+    <string name="zip_done">解压完成</string>
+    <string name="zip_failed">解压失败</string>
+    <string name="zip_empty">压缩包为空</string>
+    <string name="zip_cancelled">已取消解压</string>
+    <string name="action_compress">压缩为zip</string>
+    <string name="more_actions">更多</string>
+    <string name="compress_to">压缩到：</string>
+    <string name="compress_exists">同名压缩包已存在，是否继续？</string>
+    <string name="compress_done">压缩完成</string>
+    <string name="compress_failed">压缩失败</string>
+    <string name="compress_cancelled">已取消压缩</string>
+    <string name="zip_archive_name">归档</string>
+    <string name="type_document">文档</string>
+    <string name="type_text">文本</string>
+    <string name="type_code">代码文件</string>
+    <string name="type_apk">安卓应用</string>
+    <string name="type_other">文件</string>
+
+    <!-- 收藏 -->
+    <string name="favorites_title">收藏</string>
+    <string name="favorites_empty">暂无收藏\n点击文件菜单中的星标即可添加</string>
+    <string name="favorite_tag_all">全部</string>
+    <string name="favorite_tag_none">未归类</string>
+    <string name="favorite_tag_title">标签</string>
+    <string name="favorite_tag_new">新建标签</string>
+    <string name="favorite_tag_name_hint">标签名称</string>
+    <string name="favorite_tag_remove">清除标签</string>
+    <string name="favorite_tag_set">设置标签</string>
+    <string name="fav_net_expired_delete">删除收藏</string>
+
+    <string name="fav_net_expired_msg">该网络文件或文件夹已失效，可能已被移动或删除。</string>
+
+    <string name="fav_net_expired_title">文件/文件夹已失效</string>
+
+    <string name="fav_net_badge">网络</string>
+
+    <string name="fav_net_section">网络收藏</string>
+
+    <string name="fav_local_badge">本地</string>
+
+
+    <!-- 设置 -->
+    <string name="settings_title">设置</string>
+    <string name="section_appearance">外观</string>
+    <string name="section_language">语言</string>
+    <string name="section_about">关于</string>
+    <string name="settings_theme_color">主题颜色</string>
+    <string name="settings_theme_mode">深浅模式</string>
+    <string name="theme_mode_system">跟随系统</string>
+    <string name="theme_mode_light">浅色</string>
+    <string name="theme_mode_dark">深色</string>
+    <string name="settings_language_label">显示语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zhTW">繁體中文</string>
+
+    <string name="language_en">English</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="settings_dual_pane">双栏模式</string>
+    <string name="about_name">Next File 文件管理器</string>
+    <string name="about_version">正式版 %1$s</string>
+    <string name="about_description">新一代文件管理器，支持多国语言，多彩主题。内置图片浏览器，音频、视频播放器，支持网络挂载 SMB、FTP、WebDAV。支持本地文档全文关键词搜索。</string>
+    <string name="settings_remember_last_path">默认打开上次使用的文件夹</string>
+    <string name="theme_blue">蓝色</string>
+    <string name="theme_green">绿色</string>
+    <string name="theme_orange">橙色</string>
+    <string name="theme_purple">紫色</string>
+    <string name="theme_pink">粉色</string>
+    <string name="theme_teal">青色</string>
+    <string name="theme_red">红色</string>
+    <string name="theme_indigo">靛蓝</string>
+    <string name="theme_lavender">薰衣草</string>
+    <string name="theme_peach">蜜桃</string>
+    <string name="theme_aurora">极光</string>
+    <string name="theme_forest">森林</string>
+    <string name="theme_ocean">海洋</string>
+    <string name="theme_sunset">夕阳</string>
+    <string name="theme_rainbow">彩虹</string>
+    <string name="theme_group_gradient">渐变</string>
+    <string name="theme_group_pure">纯色</string>
+    <string name="theme_milk">奶茶粉</string>
+    <string name="theme_apple">苹果绿</string>
+    <string name="theme_haze">雾霾蓝</string>
+    <string name="theme_graphite">石墨灰</string>
+    <string name="theme_paper">纸张</string>
+
+    <!-- 存储权限 -->
+    <string name="storage_permission_title">需要存储权限</string>
+    <string name="storage_permission_message">Next File 需要「所有文件访问」权限才能管理您存储空间中的文件。将跳转到系统设置进行授权。</string>
+    <string name="storage_blocked_title">无法读取存储</string>
+    <string name="storage_blocked_allfiles">Next File 已有存储权限，但系统仍把它限制在沙盒内，因此看不到其他应用的文件。请到「设置 → 应用 → Next File → 权限」打开「所有文件访问」，然后返回。</string>
+    <string name="storage_blocked_legacy">本机系统基于 Android 10（HarmonyOS 2/3 属于此类），会把应用限制在存储沙盒内，因此列不出其他应用的文件。授予存储权限后请重启应用；若仍显示本页，说明该系统拒绝了旧版文件访问模式。</string>
+    <string name="storage_blocked_dir_title">无法读取此文件夹</string>
+    <string name="storage_blocked_dir">所有文件访问权限已经开通，问题出在这个位置本身：其他应用的 Android/data 目录，以及存储根目录之上的系统路径，系统都不允许列出。请返回上一级，或回到内部存储。</string>
+    <string name="btn_back_to_root">回到内部存储</string>
+    <string name="btn_grant">授予权限</string>
+    <string name="btn_later">稍后</string>
+
+    <!-- 播放器 -->
+    <string name="player_play">播放</string>
+    <string name="player_pause">暂停</string>
+    <string name="player_previous">上一个</string>
+    <string name="player_next">下一个</string>
+    <string name="player_speed">倍速</string>
+    <string name="player_aspect">画面比例</string>
+    <string name="player_repeat_off">不循环</string>
+    <string name="player_repeat_all">列表循环</string>
+    <string name="player_repeat_one">单曲循环</string>
+    <string name="player_audio_track">音轨</string>
+    <string name="player_tracks_title">音轨与字幕</string>
+    <string name="player_tracks">轨道</string>
+    <string name="player_audio_group">音轨</string>
+    <string name="player_subtitle_group">字幕</string>
+    <string name="player_track_auto">自动</string>
+    <string name="player_track_off">关闭</string>
+    <string name="player_audio_only">正在播放音频</string>
+    <string name="player_lock">锁定控制</string>
+    <string name="player_unlock">解锁控制</string>
+    <string name="player_error">播放出错</string>
+    <string name="player_compat_switch">已切换兼容播放（忽略编辑列表）</string>
+    <string name="player_aspect_fit">适应</string>
+    <string name="player_aspect_fill">铺满</string>
+    <string name="player_aspect_stretch">拉伸</string>
+    <string name="player_aspect_zoom">裁切</string>
+    <string name="player_orientation_lock">锁定方向</string>
+    <string name="player_orientation_unlock">解锁方向</string>
+    <string name="player_orientation_auto">自动旋转</string>
+    <string name="player_orientation_force_landscape">强制横屏</string>
+    <string name="player_orientation_force_portrait">强制竖屏</string>
+
+    <!-- Open with / share -->
+    <string name="action_open_with">打开为</string>
+
+    <!-- Network storage -->
+    <string name="nav_network">网络</string>
+    <string name="net_scan">扫描局域网</string>
+    <string name="net_scanning">正在扫描局域网设备…</string>
+    <string name="net_add">添加服务器</string>
+    <string name="net_devices">局域网设备</string>
+    <string name="net_no_devices">未发现设备，请检查网络连接</string>
+    <string name="net_shares">已配置服务器</string>
+    <string name="net_no_shares">还没有配置服务器，点击「添加服务器」开始</string>
+    <string name="net_name">显示名称</string>
+    <string name="net_host">主机地址</string>
+    <string name="net_port">端口（可选）</string>
+    <string name="net_path">路径（可选）</string>
+    <string name="net_username">用户名</string>
+    <string name="net_password">密码</string>
+    <string name="net_save">保存</string>
+    <string name="net_edit">编辑</string>
+    <string name="net_delete">删除</string>
+    <string name="net_test">测试连接</string>
+    <string name="net_connect_ok">连接成功</string>
+    <string name="net_connect_fail">连接失败：%1$s</string>
+    <string name="net_delete_confirm_title">删除服务器</string>
+    <string name="net_delete_confirm_message">确定删除「%1$s」吗？</string>
+    <string name="net_add_from_device">添加</string>
+    <string name="net_download">下载</string>
+    <string name="net_downloading">正在下载</string>
+    <string name="net_download_fail">下载失败</string>
+    <string name="net_download_ask_title">下载文件</string>
+    <string name="net_download_ask_message">下载「%1$s」（%2$s）？</string>
+    <string name="net_download_saved">已保存到 %1$s</string>
+    <string name="net_delete_files_title">删除</string>
+    <string name="net_delete_files_message">从服务器删除选中的 %1$d 个项目？</string>
+    <string name="net_rename_title">重命名</string>
+    <string name="net_uploading">正在上传…</string>
+    <string name="net_upload_fail">上传失败</string>
+
+    <!-- 类别 -->
+    <string name="nav_categories">类别</string>
+    <string name="cat_recent">最近</string>
+    <string name="cat_recent_desc">最近使用过的文件</string>
+    <string name="cat_images">图像</string>
+    <string name="cat_images_desc">照片和图片</string>
+    <string name="cat_audio">音频</string>
+    <string name="cat_audio_desc">音乐和录音</string>
+    <string name="cat_videos">视频</string>
+    <string name="cat_videos_desc">视频文件</string>
+    <string name="cat_documents">文档</string>
+    <string name="cat_apk">安装包</string>
+    <string name="cat_apk_desc">Android 安装包</string>
+<string name="install_permission_hint">请在系统设置中允许 Next File「安装未知应用」，然后重新点击安装。</string>
+<string name="folder_file_count">%1$d 个文件</string>
+    <string name="cat_documents_desc">文档与办公文件</string>
+    <string name="cat_code">代码</string>
+    <string name="cat_code_desc">源码与配置文件：KT、JAVA、PY、JS、JSON、XML 等</string>
+    <string name="category_truncated">仅显示最新 %1$d 项</string>
+    <string name="category_sort_title">文件夹排序</string>
+    <string name="category_sort_name">名称</string>
+    <string name="category_sort_count">文件数量</string>
+    <string name="category_sort_date">最近修改</string>
+    <string name="cat_ebook">电子书</string>
+    <string name="cat_ebook_desc">书籍、电子书与漫画</string>
+    <string name="cat_archive">压缩包</string>
+    <string name="cat_archive_desc">压缩文件：ZIP、RAR、7Z 等</string>
+    <string name="details_title">详情</string>
+    <string name="detail_name">名称</string>
+    <string name="detail_path">路径</string>
+    <string name="detail_duration">时长</string>
+    <string name="detail_resolution">分辨率</string>
+    <string name="detail_size">大小</string>
+    <string name="detail_modified">修改时间</string>
+    <string name="recycle_auto_clear">回收站中的文件将保留 90 天，到期后自动永久删除。</string>
+    <string name="search_filter_all">全部类型</string>
+    <string name="search_filter_other">其他</string>
+    <string name="pane_left">上栏</string>
+    <string name="pane_right">下栏</string>
+    <string name="settings_open_dir">收藏/搜索跳转栏位</string>
+    <string name="settings_single_pane">单栏模式显示</string>
+    <string name="section_preferences">偏好设置</string>
+
+
+    <string name="category_sort_size">大小</string>
+    <string name="category_folder_summary">%1$d 个文件 · %2$s</string>
+    <string name="detail_camera">相机型号</string>
+    <string name="detail_aperture">光圈</string>
+    <string name="detail_shutter">快门速度</string>
+    <string name="detail_iso">ISO</string>
+    <string name="detail_focal">焦距</string>
+    <string name="detail_taken">拍摄时间</string>
+    <string name="detail_samplerate">采样率</string>
+    <string name="detail_bitrate">比特率</string>
+    <string name="detail_channels">声道</string>
+    <string name="detail_codec">编码</string>
+    <string name="detail_framerate">帧率</string>
+    <string name="detail_rotation">旋转</string>
+    <string name="search_history">最近搜索</string>
+    <string name="search_clear_history">清空历史记录</string>
+    <string name="search_clear_confirm_title">清空搜索历史</string>
+    <string name="search_clear_confirm_msg">确定要清空全部搜索历史记录吗？此操作不可撤销。</string>
+    <string name="search_no_history">暂无搜索记录</string>
+
+
+
+    <!-- 选择 -->
+    <string name="action_select_all">全选</string>
+
+    <string name="action_select_para">本段全选</string>
+    <string name="action_select_inverse">反选</string>
+
+    <!-- LocalSend -->
+    <string name="localsend_not_installed">未找到可接收的设备</string>
+
+    <!-- Search -->
+    <string name="nav_search">搜索</string>
+    <string name="search_hint">文件或文件夹名称</string>
+    <string name="search_go">搜索</string>
+    <string name="search_placeholder">输入关键词搜索文件和文件夹</string>
+    <string name="search_no_result">未找到匹配项</string>
+    <string name="search_result_count">共 %1$d 个结果</string>
+
+    <!-- 背景 -->
+    <string name="section_background">背景</string>
+    <string name="bg_pick">选择图片</string>
+    <string name="bg_clear">清除</string>
+    <string name="bg_alpha">背景透明度</string>
+    <string name="bg_set_ok">背景图片已设置</string>
+    <string name="bg_set_fail">背景图片设置失败</string>
+    <string name="editor_readonly">只读</string>
+    <string name="editor_unsaved_title">未保存的修改</string>
+    <string name="editor_unsaved_msg">不保存就关闭，修改将丢失。</string>
+    <string name="editor_discard">放弃</string>
+    <string name="editor_truncated">仅显示前 4 MB</string>
+    <string name="editor_editable">可编辑</string>
+    <string name="msg_saved">已保存</string>
+    <string name="msg_save_failed">保存失败</string>
+    <string name="msg_open_failed">打开文件失败</string>
+    <string name="msg_file_missing">文件已不存在</string>
+    <string name="recycle_placeholder">回收站（%1$d 项）</string>
+    <string name="recycle_empty_hint">回收站为空</string>
+    <string name="recycle_empty_title">清空回收站</string>
+    <string name="recycle_empty_confirm">确定永久删除回收站中的所有项目？</string>
+    <string name="recycle_purge_title">永久删除</string>
+    <string name="recycle_purge_confirm">确定永久删除“%1$s”？</string>
+    <string name="recycle_restore">恢复</string>
+    <string name="recycle_restore_all">全部恢复</string>
+    <string name="recycle_select">多选</string>
+    <string name="recycle_selected">已选 %1$d 项</string>
+    <string name="recycle_restore_confirm">恢复 %1$d 项到原位置？</string>
+    <string name="msg_restore_partial">已恢复 %1$d 项，%2$d 项失败</string>
+    <string name="recycle_empty">清空</string>
+    <string name="recycle_ask_title">删除</string>
+    <string name="recycle_ask_message">将 %1$d 个项目移入回收站还是永久删除？</string>
+    <string name="recycle_move">移入回收站</string>
+    <string name="delete_permanent">永久删除</string>
+    <string name="settings_recycle_bin">回收站</string>
+    <string name="nav_recycle">回收站</string>
+    <string name="transfer_conflict_title">存在同名文件</string>
+    <string name="transfer_conflict_message">目标位置已存在同名文件或文件夹，是否覆盖？</string>
+    <string name="transfer_overwrite">覆盖</string>
+    <string name="transfer_skip">放弃</string>
+    <string name="action_edit">编辑</string>
+    <string name="msg_recycle_ok">已移入回收站</string>
+    <string name="msg_restore_ok">已恢复</string>
+    <string name="msg_restore_failed">恢复失败</string>
+    <string name="msg_recycle_emptied">回收站已清空</string>
+    <string name="press_back_again">再按一次返回键退出</string>
+    <string name="image_slideshow_interval">幻灯片切换间隔</string>
+    <string name="image_slideshow_seconds">秒</string>
+    <string name="image_slideshow_active">当前</string>
+    <string name="image_unable_preview">无法预览该图片</string>
+    <string name="settings_index_rebuild">重建索引</string>
+    <string name="index_rebuilt">索引已重建</string>
+    <string name="index_building">索引正在重建，请稍候…</string>
+
+    <string name="settings_clear_cache">清理缓存</string>
+    <string name="cache_confirm_title">清理缓存</string>
+    <string name="cache_confirm_message">将删除应用的缓存文件（图片缩略图、播放器临时文件等），不影响您的文件。</string>
+    <string name="cache_cleared">已释放 %1$s</string>
+    <string name="editor_preview">预览</string>
+    <string name="editor_code">代码</string>
+    <string name="settings_fingerprint">指纹锁</string>
+    <string name="fp_title">指纹验证</string>
+    <string name="fp_subtitle">验证指纹以进入应用</string>
+    <string name="fp_cancel">取消</string>
+    <string name="fp_unlock">解锁</string>
+    <string name="fp_lock_msg">应用已锁定</string>
+    <string name="fp_hint">用指纹解锁后进入</string>
+    <string name="fp_unavailable">设备不支持指纹，请在设置中关闭指纹锁</string>
+    <string name="action_localsend_send">通过局域网发送</string>
+    <string name="section_localsend">局域网传输</string>
+    <string name="ls_send_title">局域网发送</string>
+    <string name="ls_receive_title">局域网接收</string>
+    <string name="ls_no_files">没有可发送的文件</string>
+    <string name="ls_too_many_files">文件过多，只添加了前 %1$d 个</string>
+    <string name="ls_no_devices">未发现设备</string>
+    <string name="ls_no_devices_hint">点击右上角“扫描”搜索附近设备</string>
+    <string name="ls_scan">扫描</string>
+    <string name="ls_files_to_send">待发送 %1$d 个文件</string>
+    <string name="ls_files_sent">已发送 %1$d 个文件</string>
+    <string name="ls_sent">已发送 %1$d/%2$d</string>
+    <string name="ls_send_failed">发送失败：%1$s</string>
+    <string name="ls_failed">失败</string>
+    <string name="ls_progress">%1$d/%2$d</string>
+    <string name="ls_accept">接受</string>
+    <string name="ls_decline">拒绝</string>
+    <string name="ls_start">开始</string>
+    <string name="ls_stop">停止</string>
+    <string name="ls_save_to">保存到：%1$s</string>
+    <string name="ls_listening_on">正在监听，等待连接…</string>
+    <string name="ls_not_listening">已停止接收</string>
+    <string name="ls_waiting">等待接收文件…</string>
+    <string name="ls_port_busy">端口被占用，无法启动接收</string>
+    <string name="ls_multicast_fail">组播初始化失败，无法发现设备</string>
+    <string name="ls_err_pin">对方启用了 PIN 校验，当前版本暂不支持</string>
+    <string name="ls_err_rejected">对方拒绝了本次传输</string>
+    <string name="ls_err_busy">对方正在与另一台设备传输</string>
+    <string name="ls_err_checksum">校验失败，文件在传输中损坏</string>
+    <string name="ls_setting_name">设备名称</string>
+    <string name="ls_setting_port">端口</string>
+    <string name="ls_setting_dir">接收目录</string>
+    <string name="ls_setting_auto">自动接受文件</string>
+    <string name="ls_setting_hint">兼容 LocalSend v2.2 协议，同一 Wi-Fi 下通过组播发现设备，可与安装了 LocalSend 的设备直接互传。</string>
+    <string name="ls_listening">开始接收</string>
+
+    <!-- Backup & restore / photo view -->
+    <string name="section_backup">备份与恢复</string>
+    <string name="backup_export">导出配置</string>
+    <string name="backup_export_desc">把主题、布局、收藏、网络共享等设置保存到文件</string>
+    <string name="backup_import">导入配置</string>
+    <string name="backup_import_desc">从备份文件恢复设置</string>
+    <string name="backup_note">填写口令会对网络密码加密；不填则密码以明文存储在备份文件中，请妥善保管该文件。</string>
+    <string name="backup_pass_label">口令（可留空）</string>
+    <string name="backup_pass_export_note">填写口令可将网络密码加密后写入；留空则以明文保存。</string>
+    <string name="backup_pass_import_note">该备份包含 %1$d 个加密的网络密码。必须使用与导出时完全一致的口令；口令错误或留空都不会导入任何内容。</string>
+    <string name="backup_pass_label_import">口令（必填）</string>
+    <string name="backup_pass_wrong">导入失败：口令不正确，未导入任何内容</string>
+    <string name="backup_export_ok">配置已导出：%1$d 项，加密保存 %2$d 个网络密码</string>
+    <string name="backup_export_ok_nopass">配置已导出：%1$d 项（未包含密码）</string>
+    <string name="backup_export_fail">导出失败</string>
+    <string name="backup_import_ok">配置已导入：%1$d 项，%2$d 个网络共享，恢复 %3$d 个密码</string>
+    <string name="backup_import_fail">导入失败</string>
+    <string name="backup_invalid">不是有效的 Next File 备份文件</string>
+    <string name="image_mode_photos">图片</string>
+    <string name="image_mode_albums">相册</string>
+    <string name="image_mode_cloud">云相册</string>
+    <string name="photos_today">今天</string>
+    <string name="photos_yesterday">昨天</string>
+    <string name="photos_day_count">%1$d 张</string>
+
+    <!-- Editor -->
+    <string name="editor_font_hint">字号 %1$d sp</string>
+
+    <!-- Backup / photo timeline / editor / LocalSend errors -->
+    <string name="player_retry">重试</string>
+
+    <!-- Round 1.32.0: fingerprint lock, system info, LocalSend hub -->
+    <string name="section_security">安全</string>
+    <string name="fp_enable_title">开启指纹锁</string>
+    <string name="fp_enable_msg">开启后，每次启动应用，或离开应用较长时间再回来，都需要验证指纹或锁屏密码。</string>
+    <string name="fp_disable_title">关闭指纹锁</string>
+    <string name="fp_disable_msg">关闭前需要验证一次身份，防止他人擅自关闭。</string>
+    <string name="fp_no_enroll_title">未录入指纹</string>
+    <string name="fp_no_enroll">请先在系统设置中录入指纹或设置锁屏密码，再开启此开关。</string>
+    <string name="fp_go_settings">去设置</string>
+    <string name="fp_failed">验证失败，请重试</string>
+    <string name="fp_emergency">关闭指纹锁</string>
+    <string name="nav_system">系统信息</string>
+    <string name="sys_copy">复制全部</string>
+    <string name="sys_copied">已复制到剪贴板</string>
+    <string name="sys_na">不可用</string>
+    <string name="sys_device">设备</string>
+    <string name="sys_brand">品牌</string>
+    <string name="sys_model">型号</string>
+    <string name="sys_device_code">设备 / 产品</string>
+    <string name="sys_hardware">硬件平台</string>
+    <string name="sys_system">系统</string>
+    <string name="sys_android">Android 版本</string>
+    <string name="sys_sdk">API 级别</string>
+    <string name="sys_patch">安全补丁</string>
+    <string name="sys_build">版本号</string>
+    <string name="sys_kernel">内核</string>
+    <string name="sys_uptime">已开机</string>
+    <string name="sys_cpu">处理器</string>
+    <string name="sys_cpu_model">处理器型号</string>
+    <string name="sys_cpu_arch">架构</string>
+    <string name="sys_cpu_cores">核心数</string>
+    <string name="sys_cpu_freq">最高频率</string>
+    <string name="sys_memory">内存</string>
+    <string name="sys_ram_total">总内存</string>
+    <string name="sys_ram_used">已用</string>
+    <string name="sys_ram_avail">可用</string>
+    <string name="sys_storage">存储</string>
+    <string name="sys_storage_internal">应用数据分区</string>
+    <string name="sys_storage_volume">存储卷</string>
+    <string name="sys_battery">电池</string>
+    <string name="sys_battery_level">电量</string>
+    <string name="sys_battery_status">状态</string>
+    <string name="sys_battery_temp">温度</string>
+    <string name="sys_battery_health">健康度</string>
+    <string name="sys_battery_tech">电池技术</string>
+    <string name="battery_charging">充电中</string>
+    <string name="battery_full">已充满</string>
+    <string name="battery_discharging">放电中</string>
+    <string name="battery_not_charging">未充电</string>
+    <string name="battery_health_good">良好</string>
+    <string name="battery_health_overheat">过热</string>
+    <string name="battery_health_dead">已损坏</string>
+    <string name="battery_health_overvoltage">电压过高</string>
+    <string name="battery_health_cold">温度过低</string>
+    <string name="sys_display">显示</string>
+    <string name="sys_screen_size">分辨率</string>
+    <string name="sys_screen_density">像素密度</string>
+    <string name="sys_screen_refresh">刷新率</string>
+    <string name="sys_network">网络</string>
+    <string name="sys_net_type">连接类型</string>
+    <string name="sys_net_none">未连接</string>
+    <string name="sys_net_wifi">Wi-Fi</string>
+    <string name="sys_net_cellular">移动数据</string>
+    <string name="sys_net_ethernet">以太网</string>
+    <string name="sys_net_vpn">VPN</string>
+    <string name="sys_net_other">其他</string>
+    <string name="sys_net_ip">IP 地址</string>
+    <string name="sys_app">应用</string>
+    <string name="sys_app_version">版本</string>
+    <string name="sys_app_package">包名</string>
+    <string name="nav_localsend">局域网传输</string>
+    <string name="ls_hub_hint">在同一 Wi-Fi 下与附近设备互传文件，无需账号。</string>
+    <string name="ls_auto_on">自动接收</string>
+    <string name="ls_auto_off">保存前询问</string>
+    <string name="ls_receive">接收文件</string>
+    <string name="ls_receive_desc">打开接收页面，等待附近设备发送到本机</string>
+    <string name="ls_send">发送文件</string>
+    <string name="ls_send_desc">从系统选择器挑选文件，或先在文件列表选中再发送</string>
+    <string name="ls_send_selected">已选 %1$d 项，点击发送</string>
+    <string name="ls_need_selection">请先在文件列表中选中文件</string>
+    <string name="ls_receive_hint">传输期间请保持接收页面在前台，两台设备需处于同一网络。</string>
+    <string name="ls_open_settings">传输设置</string>
+    <string name="ls_open_fail">无法打开接收页面</string>
+    <string name="ls_settings_title">传输设置</string>
+    <string name="ebook_format_files">共 %1$d 本</string>
+    <string name="code_format_files">共 %1$d 个文件</string>
+    <string name="editor_search_hint">在文件中查找</string>
+    <string name="editor_search_result">%1$d/%2$d</string>
+    <string name="editor_search_none">无匹配</string>
+    <string name="editor_search_prev">上一个匹配</string>
+    <string name="editor_search_next">下一个匹配</string>
+    <string name="editor_search_close">关闭查找</string>
+    <string name="ls_sending_to">正在发送到 %1$s</string>
+    <string name="ls_receiving_from">正在接收 %1$s</string>
+    <string name="ls_bytes_progress">%1$s / %2$s</string>
+    <string name="ls_transfer_speed">%1$s/s</string>
+    <string name="ls_wait_peer">等待对方接受…</string>
+    <string name="ls_receive_done">接收完成，共 %1$d 个文件</string>
+    <string name="ls_send_done">发送完成，共 %1$d 个文件</string>
+    <string name="ls_port_bind_failed">端口 %1$d 无法监听（可能已被占用）</string>
+    <string name="ls_cert_mismatch">证书指纹不一致（%1$s），已中止连接</string>
+    <string name="ls_progress_idle">就绪</string>
+    <string name="search_mode_name">名称</string>
+    <string name="search_mode_content">全文</string>
+    <string name="ft_hint">搜索文件内容</string>
+    <string name="ft_regex_invalid">正则表达式有误</string>
+    <string name="ft_search_failed">搜索失败，请重试</string>
+    <string name="ft_index_status">已索引 %1$d 个文件 · 源文件合计 %2$s</string>
+    <string name="ft_index_empty">尚未建立索引</string>
+    <string name="ft_index_updated">更新于 %1$s</string>
+    <string name="ft_update">更新</string>
+    <string name="ft_rebuild">重建</string>
+    <string name="ft_auto_update">自动更新</string>
+    <string name="ft_index_building">正在建立 %1$d / %2$d</string>
+    <string name="ft_index_preparing">正在准备…</string>
+    <string name="ft_notif_channel">全文索引</string>
+    <string name="ft_notif_title">全文索引</string>
+    <string name="ft_notif_body_reading">正在读取 %1$d / %2$d</string>
+    <string name="ft_phase_cleaning">正在清理旧条目…</string>
+    <string name="ft_phase_comparing">正在比对文件…</string>
+    <string name="ft_phase_cancelling">正在取消…</string>
+    <string name="ft_now_reading">正在读取：%1$s</string>
+    <string name="ft_index_slow_hint">若文件较多，索引时间可能较长</string>
+    <string name="ft_capacity_reached">已达索引容量上限，%1$d 个文件未收录</string>
+    <string name="ft_index_skipped">已跳过 %1$d 个无法解析的文件（最近：%2$s）</string>
+    <string name="ft_retry_skipped">重试</string>
+    <string name="ft_scanning">正在扫描索引… %1$d%%</string>
+    <string name="ft_no_text_skipped">另有 %1$d 个文档没有文字层（扫描版 PDF、纯图片幻灯片等）</string>
+    <string name="ft_memory_skipped">内存不足，本轮跳过 %1$d 个文档（已记为待补跑，可点「重试」）</string>
+    <string name="ft_last_crash">上次索引异常中断：%1$s（%2$s）</string>
+    <string name="ft_index_not_ready">文件索引尚未就绪（存储扫描未完成），本次未索引，请稍后重试</string>
+    <string name="ft_index_write_failed">索引写入失败（可能是存储空间不足），请清理空间后重建</string>
+    <string name="ft_index_nobody">索引里只有文件记录、没有正文，因此搜不到内容。请重建索引</string>
+    <string name="ft_notif_off">通知权限未开启，后台进度不会显示。点此开启。</string>
+
+    <string name="transfer_notif_channel">文件传输</string>
+    <string name="transfer_sending">正在发送</string>
+    <string name="transfer_receiving">正在接收</string>
+    <string name="ls_history">传输记录</string>
+    <string name="ls_history_desc">最近 %1$d 天的收发文件</string>
+    <string name="ls_history_keep">保留 %1$d 天，之后自动清除</string>
+    <string name="ls_history_empty">还没有传输记录</string>
+    <string name="ls_history_clear">清空记录</string>
+    <string name="ls_history_clear_confirm">清空全部传输记录？文件本身不会被删除。</string>
+    <string name="ls_history_sent">已发送</string>
+    <string name="ls_history_recv">已接收</string>
+    <string name="ls_history_missing">文件已不存在</string>
+    <string name="ft_index_usage">索引库上限 %1$s（按可用空间分配）</string>
+    <string name="settings_ft_enabled">全文搜索</string>
+    <string name="settings_ft_enabled_desc">关闭后只保留名称搜索，不再建立内容索引。</string>
+    <string name="ft_preview_pick">在左侧选择一个命中，即可在这里查看正文。</string>
+    <string name="ft_preview_empty">这个文件没有可预览的正文，可能是索引已过期。</string>
+    <string name="ft_preview_prev">上一个命中</string>
+    <string name="ft_preview_next">下一个命中</string>
+    <string name="ft_hit_position">%1$d / %2$d</string>
+    <string name="ft_result_count">命中 %1$d 个文件</string>
+    <string name="ft_result_partial">显示前 %1$d 条，共 %2$d 个文件命中（结果可能不完整）</string>
+    <string name="ft_no_result">没有匹配的内容</string>
+    <string name="ft_index_empty_hint">尚未建立索引。只需建立一次，之后新增文件会自动补齐。</string>
+    <string name="ft_placeholder">输入关键词搜索文件内容</string>
+    <string name="ft_line">第 %1$d 行</string>
+    <string name="ft_count_of">共 %1$d 处</string>
+    <string name="ft_count_of_more">共 %1$d 处以上</string>
+    <string name="ft_expand">展开全部命中</string>
+    <string name="ft_collapse">收起命中</string>
+    <string name="favorite_tag_frequent">常用</string>
+    <string name="favorite_frequent_empty">打开两次以上的收藏会自动出现在这里</string>
+    <string name="backup_plain_warn">未填写口令：网络密码将以明文保存到此文件。</string>
+    <string name="backup_export_ok_plain">配置已导出：%1$d 项，%2$d 个网络密码以明文保存</string>
+    <string name="ft_mode_exact">精确</string>
+    <string name="ft_mode_regex">正则</string>
+    <string name="ft_settings_title">全文搜索设置</string>
+    <string name="ft_status_title">索引状态</string>
+    <string name="ft_status_never">尚未建立索引</string>
+    <string name="ft_auto_update_desc">打开全文搜索页时自动补齐未入库文件；常规刷新最多每 24 小时一次，连续无进展会暂停</string>
+    <string name="ft_update_desc">更新会补读尚未入库的文件，并重读新增或修改过的文件。</string>
+    <string name="ft_rebuild_desc">重建会清空现有索引并重新扫描全部文件。</string>
+    <string name="ft_rebuild_confirm_title">重建索引？</string>
+    <string name="ft_rebuild_confirm_msg">将删除现有索引并重新读取全部文本与代码文件，可能需要较长时间。</string>
+    <string name="ft_scope_title">索引范围</string>
+    <string name="ft_scope_body">收录全机的文本与代码文件，以及可复制文字的 PDF、Word（.docx）、Excel（.xlsx）、PowerPoint（.pptx）、OpenDocument（.odt）与 EPUB 电子书：单个文本文件 2MB 以内、单个文档 12MB 以内（PDF 8MB 以内）。索引库按设备可用空间分配，最多 10GB；写满后剩余文件不再收录。扫描版 PDF 与纯图片幻灯片没有文字层，无法搜索。需要密码才能打开的 PDF 也不收录。</string>
+    <string name="ft_progress_percent">%1$d%%</string>
+    <string name="ft_first_index">首次建立索引</string>
+    <string name="ft_update_running">正在更新索引</string>
+    <string name="ft_build_now">立即建立</string>
+
+    <!-- 图片类别设置（隐藏/排除文件夹、网络相册） -->
+    <string name="photo_settings_title">图片设置</string>
+    <string name="photo_hidden_title">隐藏文件夹</string>
+    <string name="photo_hidden_desc">只在图片类别中跳过这些文件夹，文件在"文件"页和搜索里仍然可以看到。</string>
+    <string name="photo_excluded_title">排除文件夹</string>
+    <string name="photo_excluded_desc">排除后不再录入索引：里面的文件也不会出现在搜索和其他类别里。</string>
+    <string name="photo_dir_add">添加文件夹</string>
+    <string name="photo_dir_none">还没有添加</string>
+    <string name="photo_dir_remove">移除</string>
+    <string name="photo_dir_remove_confirm">排除</string>
+    <string name="photo_excluded_confirm">排除这个文件夹？</string>
+    <string name="photo_excluded_confirm_body">里面的文件将从索引中删除，搜索和所有类别里都不再出现。以后取消排除需要重新扫描才能找回。</string>
+    <string name="photo_rescan">重新扫描文件索引</string>
+    <string name="photo_rescan_desc">取消排除后，需要重新扫描才能把文件找回来。</string>
+    <string name="photo_rescan_running">正在扫描…</string>
+    <string name="photo_rescan_done">文件索引已更新</string>
+    <string name="photo_settings_albums">云相册</string>
+    <string name="photo_albums_desc">共享目录里的文件夹，在图片类别中以云相册模式浏览，与本地相册分开。</string>
+    <string name="photo_albums_off_hint">请先在设置中打开云相册开关。</string>
+    <string name="photo_album_add">添加云相册</string>
+    <string name="photo_album_none">还没有添加相册</string>
+    <string name="photo_album_empty">这个相册里没有图片</string>
+    <string name="photo_album_error">打不开这个相册</string>
+    <string name="photo_album_retry">重试</string>
+    <string name="settings_photo_albums">云相册</string>
+    <string name="settings_photo_albums_desc">打开后图片类别会多一个云相册模式（齿轮图标里设置）。</string>
+    <string name="dir_pick_title">选择文件夹</string>
+    <string name="dir_pick_up">上一级</string>
+    <string name="dir_pick_empty">没有子文件夹</string>
+    <string name="dir_pick_here">选择此文件夹</string>
+
+    <!-- 网络相册管理（1.34.21 起独立成页） -->
+    <string name="photo_album_edit">编辑相册</string>
+    <string name="photo_album_delete_title">删除相册</string>
+    <string name="photo_album_delete_message">确定删除「%1$s」吗？只移除这里的相册条目，网络上的文件不受影响。</string>
+    <string name="photo_album_stale">刷新失败，显示的是上次的列表</string>
+    <string name="ft_pending_title">未入库文件明细</string>
+    <string name="ft_pending_wait">待补跑 %1$d 个</string>
+    <string name="ft_pending_excluded">已判定不收录 %1$d 个（原因如下）</string>
+</resources>

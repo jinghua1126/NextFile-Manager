@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Launch-window skeleton, portrait. The system draws this before the first
+    Compose frame and keeps showing it until the real UI tree is composed, so
+    the cold-start window reads as the app's own interface instead of a blank
+    plate. It is outline only: no text, no icons, no language strings.
+
+    Colours are resource references so values-night picks the dark plate. The
+    vector is stretched to the window; the two panes are drawn as a top and a
+    bottom half, matching the portrait layout.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="640dp"
+    android:viewportWidth="360"
+    android:viewportHeight="640">
+
+    <path android:fillColor="@color/splash_background"
+        android:pathData="M0,0H360V640H0Z" />
+
+    <path android:fillColor="@color/skeleton_bar"
+        android:pathData="M0,0H360V56H0Z M0,592H360V640H0Z" />
+
+    <path android:fillColor="@color/skeleton_split"
+        android:pathData="M0,318H360V321H0Z" />
+
+    <path android:fillColor="@color/skeleton_block"
+        android:pathData="M16,78H36V98H16Z M16,114H36V134H16Z M16,150H36V170H16Z M16,186H36V206H16Z M16,336H36V356H16Z M16,372H36V392H16Z M16,408H36V428H16Z M16,444H36V464H16Z" />
+
+    <path android:fillColor="@color/skeleton_line"
+        android:pathData="M16,22H112V32H16Z M48,84H160V92H48Z M48,120H142V128H48Z M48,156H172V164H48Z M48,192H136V200H48Z M48,342H156V350H48Z M48,378H178V386H48Z M48,414H144V422H48Z M48,450H164V458H48Z" />
+</vector>

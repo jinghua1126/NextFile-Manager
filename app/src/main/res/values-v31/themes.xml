@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><!-- 1.39.5: launch-window probe. Opaque theme-aware color only, no artwork/text. Transparent was replaced by system white on this device. -->
+<resources>
+    <style name="Theme.NextFile" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowSplashScreenBackground">@color/splash_background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_blank</item>
+    </style>
+</resources>

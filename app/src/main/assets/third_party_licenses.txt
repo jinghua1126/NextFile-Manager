@@ -1,0 +1,66 @@
+Next File File Manager — Third-Party Components
+===============================================
+
+This application's Kotlin source is written independently. It does not contain,
+port, or adapt business code from any third-party application, and it ships no
+assets (icons, fonts, strings, layouts) taken from another product.
+
+The following libraries are used as unmodified binary dependencies via Gradle:
+
+  Component                                            Version    License
+  --------------------------------------------------   --------   ----------
+  androidx.core:core-ktx                               1.12.0     Apache-2.0
+  androidx.appcompat:appcompat                         1.6.1      Apache-2.0
+  androidx.activity:activity-compose                   1.8.2      Apache-2.0
+  androidx.lifecycle:lifecycle-runtime-ktx             2.7.0      Apache-2.0
+  androidx.lifecycle:lifecycle-viewmodel-compose       2.7.0      Apache-2.0
+  androidx.compose (BOM)                               2024.06.00 Apache-2.0
+  androidx.navigation:navigation-compose               2.7.7      Apache-2.0
+  androidx.biometric:biometric                         1.1.0      Apache-2.0
+  androidx.media3:media3-exoplayer / ui / common        1.4.1      Apache-2.0
+  androidx.media3:media3-datasource-okhttp              1.4.1      Apache-2.0
+  androidx.exifinterface:exifinterface                 1.3.7      Apache-2.0
+  com.squareup.okhttp3:okhttp                          4.12.0     Apache-2.0
+  io.coil-kt:coil-compose                              2.5.0      Apache-2.0
+  org.jetbrains.kotlinx:kotlinx-coroutines-android     1.7.3      Apache-2.0
+  com.google.code.gson:gson                            2.10.1     Apache-2.0
+  commons-net:commons-net                              3.10.0     Apache-2.0
+  eu.agno3.jcifs:jcifs-ng                              2.1.9      LGPL-2.1
+
+License texts
+-------------
+Full texts are shipped inside this APK:
+
+  assets/licenses/Apache-2.0.txt
+  assets/licenses/LGPL-2.1.txt
+
+Source: https://www.apache.org/licenses/LICENSE-2.0
+        https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+
+Replacing the LGPL library (LGPL-2.1 section 6)
+-----------------------------------------------
+jcifs-ng is used unmodified and is linked at runtime only. This application is
+not obfuscated (minifyEnabled = false) and performs no integrity or signature
+self-check, so you are free to replace it with your own build:
+
+  1. obtain the sources of eu.agno3.jcifs:jcifs-ng:2.1.9 and modify them under
+     the terms of the LGPL-2.1;
+  2. build a jar from your modified sources;
+  3. in app/build.gradle replace
+       implementation "eu.agno3.jcifs:jcifs-ng:2.1.9"
+     with
+       implementation files("libs/jcifs-ng-modified.jar")
+  4. rebuild and install with your own signing key.
+
+No other module depends on this library's internals; only net/SmbClient.kt
+calls it.
+
+Not used
+--------
+- No code, class files, images, fonts, strings or UI assets from other apps.
+- No third-party file-format parsing library: PDF, PSD, MP4, ZIP and Office
+  formats are parsed by code written for this project.
+- WebDAV and the LocalSend transfer protocol are implemented from their public
+  specifications. "LocalSend" is a protocol name and a trademark of its owner;
+  it is referenced only in the transfer settings screen to state that this app
+  is protocol-compatible with it.

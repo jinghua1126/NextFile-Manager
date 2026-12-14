@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-mode launch window: the navy brand plate, which is also the dark
+         pane colour, so the launch window and the first Compose frame agree. -->
+    <color name="splash_background">#121A30</color>
+
+    <!-- Dark variant of the launch skeleton; same names as values/colors.xml. -->
+    <color name="skeleton_bar">#1B2540</color>
+    <color name="skeleton_line">#25314F</color>
+    <color name="skeleton_block">#2C3A5C</color>
+    <color name="skeleton_split">#344265</color>
+</resources>

@@ -1,0 +1,731 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Next File</string>
+    <string name="app_full_name">Next File File Manager</string>
+
+    <!-- Navigation -->
+    <string name="nav_files">Files</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Storage -->
+    <string name="storage_internal">Internal storage</string>
+    <string name="storage_roots">Storage</string>
+
+    <!-- Toolbar actions -->
+    <string name="action_clear_input">Clear</string>
+    <string name="action_menu">More options</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_new_folder">New folder</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_view">View mode</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_dual_pane">Dual pane</string>
+    <string name="action_single_pane">Single pane</string>
+    <string name="action_show_hidden">Show hidden files</string>
+    <string name="action_hide_hidden">Hide hidden files</string>
+    <string name="action_up">Up</string>
+    <string name="action_back">Back</string>
+
+    <!-- Sort -->
+    <string name="sort_name">Name</string>
+    <string name="sort_size">Size</string>
+    <string name="sort_date">Date</string>
+    <string name="sort_type">Type</string>
+    <string name="sort_asc">Ascending</string>
+    <string name="sort_desc">Descending</string>
+    <string name="sort_dialog_title">Sort by</string>
+
+    <!-- View -->
+    <string name="view_list">List view</string>
+    <string name="view_grid">Grid view</string>
+
+    <!-- Dialogs -->
+    <string name="btn_cancel">Cancel</string>
+    <string name="action_clear_selection">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_create">Create</string>
+    <string name="btn_save">Save</string>
+    <string name="new_folder_title">New folder</string>
+    <string name="new_folder_hint">Folder name</string>
+    <string name="rename_title">Rename</string>
+    <string name="rename_hint">New name</string>
+    <string name="delete_confirm_title">Delete</string>
+    <string name="delete_confirm_message">Delete the selected %1$d item(s)? This cannot be undone.</string>
+    <string name="favorite_remove_message">Remove this item from favorites?</string>
+    <string name="btn_delete">Delete</string>
+
+    <!-- File actions -->
+    <string name="action_copy">Copy</string>
+    <string name="action_cut">Cut</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_share">Share</string>
+    <string name="action_properties">Properties</string>
+    <string name="action_add_favorite">Add to favorites</string>
+    <string name="action_remove_favorite">Remove from favorites</string>
+    <string name="action_copy_to_other">Copy to other pane</string>
+    <string name="action_move_to_other">Move to other pane</string>
+    <string name="item_selected_count">%1$d selected</string>
+
+    <!-- Messages -->
+    <string name="msg_copy_success">Copied successfully</string>
+    <string name="msg_move_success">Moved successfully</string>
+    <string name="msg_paste_done">Paste complete</string>
+    <string name="msg_delete_success">Deleted successfully</string>
+    <string name="msg_delete_failed">Failed to delete some items</string>
+    <string name="msg_operation_failed">Operation failed</string>
+    <string name="msg_no_app">No app can open this file</string>
+    <string name="msg_created">Created successfully</string>
+    <string name="msg_rename_failed">Rename failed</string>
+    <string name="msg_create_failed">Create failed</string>
+    <string name="msg_name_invalid">Invalid name</string>
+    <string name="msg_target_exists">A file with the same name already exists</string>
+    <string name="msg_same_folder">Both panes are in the same folder</string>
+
+    <!-- Transfer -->
+    <string name="transfer_copying">Copying</string>
+    <string name="transfer_moving">Moving</string>
+    <string name="transfer_cancel">Cancel</string>
+    <string name="transfer_cancelled">Operation cancelled</string>
+    <string name="transfer_skipped_all">Skipped %1$d same-name item(s)</string>
+    <string name="transfer_skipped_partial">Completed %1$d, skipped %2$d</string>
+    <string name="transfer_failed_partial">Completed %1$d, failed %2$d: %3$s</string>
+
+    <!-- Browser states -->
+    <string name="empty_folder">This folder is empty</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Properties -->
+    <string name="properties_title">Properties</string>
+    <string name="prop_name">Name</string>
+    <string name="prop_path">Path</string>
+    <string name="prop_size">Size</string>
+    <string name="prop_type">Type</string>
+    <string name="prop_date">Modified</string>
+    <string name="prop_count">Items</string>
+    <string name="prop_items">%1$d items</string>
+    <string name="prop_calculating">Calculating…</string>
+
+    <!-- File types -->
+    <string name="type_folder">Folder</string>
+    <string name="type_image">Image</string>
+    <string name="type_video">Video</string>
+    <string name="type_audio">Audio</string>
+    <string name="type_archive">Archive</string>
+    <string name="zip_extract_all">Extract all</string>
+    <string name="zip_extract">Extract</string>
+    <string name="zip_extracting">Extracting…</string>
+    <string name="zip_done">Extraction complete</string>
+    <string name="zip_failed">Extraction failed</string>
+    <string name="zip_empty">Archive is empty</string>
+    <string name="zip_cancelled">Extraction cancelled</string>
+    <string name="action_compress">Compress to ZIP</string>
+    <string name="more_actions">More</string>
+    <string name="compress_to">Compress to:</string>
+    <string name="compress_exists">A ZIP with the same name already exists. Continue?</string>
+    <string name="compress_done">Compression complete</string>
+    <string name="compress_failed">Compression failed</string>
+    <string name="compress_cancelled">Compression cancelled</string>
+    <string name="zip_archive_name">Archive</string>
+    <string name="type_document">Document</string>
+    <string name="type_text">Text</string>
+    <string name="type_code">Code</string>
+    <string name="type_apk">Android app</string>
+    <string name="type_other">File</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">No favorites yet.\nTap the star in the file menu to add one.</string>
+    <string name="favorite_tag_all">All</string>
+    <string name="favorite_tag_none">Uncategorized</string>
+    <string name="favorite_tag_title">Tag</string>
+    <string name="favorite_tag_new">New tag</string>
+    <string name="favorite_tag_name_hint">Tag name</string>
+    <string name="favorite_tag_remove">Remove tag</string>
+    <string name="favorite_tag_set">Set tag</string>
+    <string name="fav_net_expired_delete">Delete favorite</string>
+
+    <string name="fav_net_expired_msg">This network file or folder is no longer available. It may have been moved or deleted.</string>
+
+    <string name="fav_net_expired_title">File/folder unavailable</string>
+
+    <string name="fav_net_badge">Network</string>
+
+    <string name="fav_net_section">Network favorites</string>
+
+    <string name="fav_local_badge">Local</string>
+
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="section_appearance">Appearance</string>
+    <string name="section_language">Language</string>
+    <string name="section_about">About</string>
+    <string name="settings_theme_color">Theme color</string>
+    <string name="settings_theme_mode">Light/Dark mode</string>
+    <string name="theme_mode_system">Follow system</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="settings_language_label">Display language</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_zh">简体中文</string>
+    <string name="language_zhTW">繁體中文</string>
+
+    <string name="language_en">English</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_fr">Français</string>
+    <string name="language_de">Deutsch</string>
+    <string name="language_es">Español</string>
+    <string name="settings_dual_pane">Dual pane mode</string>
+    <string name="about_name">Next File Manager</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_description">A new-generation file manager: multiple languages, colorful themes. Built-in image viewer, audio and video player, and network mounting for SMB, FTP and WebDAV. Full-text keyword search across local documents.</string>
+    <string name="settings_remember_last_path">Remember last opened folder</string>
+    <string name="theme_blue">Blue</string>
+    <string name="theme_green">Green</string>
+    <string name="theme_orange">Orange</string>
+    <string name="theme_purple">Purple</string>
+    <string name="theme_pink">Pink</string>
+    <string name="theme_teal">Teal</string>
+    <string name="theme_red">Red</string>
+    <string name="theme_indigo">Indigo</string>
+    <string name="theme_lavender">Lavender</string>
+    <string name="theme_peach">Peach</string>
+    <string name="theme_aurora">Aurora</string>
+    <string name="theme_forest">Forest</string>
+    <string name="theme_ocean">Ocean</string>
+    <string name="theme_sunset">Sunset</string>
+    <string name="theme_rainbow">Rainbow</string>
+    <string name="theme_group_gradient">Gradients</string>
+    <string name="theme_group_pure">Solid colors</string>
+    <string name="theme_milk">Milk Tea Pink</string>
+    <string name="theme_apple">Apple Green</string>
+    <string name="theme_haze">Mist Blue</string>
+    <string name="theme_graphite">Graphite</string>
+    <string name="theme_paper">Paper</string>
+
+    <!-- Storage permission -->
+    <string name="storage_permission_title">Storage access needed</string>
+    <string name="storage_permission_message">Next File needs all-files access to manage files across your storage. You will be taken to the system settings to grant it.</string>
+    <string name="storage_blocked_title">Can\'t read storage</string>
+    <string name="storage_blocked_allfiles">Next File holds the storage permission, but the system still keeps it inside a sandbox, so files created by other apps stay invisible. Allow all files access in Settings → Apps → Next File → Permissions, then come back.</string>
+    <string name="storage_blocked_legacy">This system (Android 10, the base of HarmonyOS 2/3) confines apps to a storage sandbox, so files created by other apps cannot be listed. Grant the storage permission and restart the app; if this screen stays, the system is refusing legacy file access.</string>
+    <string name="storage_blocked_dir_title">Can\'t open this folder</string>
+    <string name="storage_blocked_dir">All-files access is already granted, so the problem is the location itself: other apps\' Android/data folders and the paths above the storage root cannot be listed. Go up a level, or back to internal storage.</string>
+    <string name="btn_back_to_root">Internal storage</string>
+    <string name="btn_grant">Grant access</string>
+    <string name="btn_later">Later</string>
+
+    <!-- Player -->
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_previous">Previous</string>
+    <string name="player_next">Next</string>
+    <string name="player_speed">Speed</string>
+    <string name="player_aspect">Aspect ratio</string>
+    <string name="player_repeat_off">Repeat off</string>
+    <string name="player_repeat_all">Repeat all</string>
+    <string name="player_repeat_one">Repeat one</string>
+    <string name="player_audio_track">Audio track</string>
+    <string name="player_tracks_title">Tracks</string>
+    <string name="player_tracks">Tracks</string>
+    <string name="player_audio_group">Audio</string>
+    <string name="player_subtitle_group">Subtitles</string>
+    <string name="player_track_auto">Auto</string>
+    <string name="player_track_off">Off</string>
+    <string name="player_audio_only">Playing audio</string>
+    <string name="player_lock">Lock controls</string>
+    <string name="player_unlock">Unlock controls</string>
+    <string name="player_error">Playback error</string>
+    <string name="player_compat_switch">Switched to compatibility playback (edit lists ignored)</string>
+    <string name="player_retry">Retry</string>
+    <string name="player_aspect_fit">Fit</string>
+    <string name="player_aspect_fill">Fill</string>
+    <string name="player_aspect_stretch">Stretch</string>
+    <string name="player_aspect_zoom">Zoom</string>
+    <string name="player_orientation_lock">Lock orientation</string>
+    <string name="player_orientation_unlock">Unlock orientation</string>
+    <string name="player_orientation_auto">Auto rotate</string>
+    <string name="player_orientation_force_landscape">Force landscape</string>
+    <string name="player_orientation_force_portrait">Force portrait</string>
+
+    <!-- Open with / share -->
+    <string name="action_open_with">Open as…</string>
+
+    <!-- Network storage -->
+    <string name="nav_network">Network</string>
+    <string name="net_scan">Scan LAN</string>
+    <string name="net_scanning">Scanning LAN…</string>
+    <string name="net_add">Add server</string>
+    <string name="net_devices">LAN devices</string>
+    <string name="net_no_devices">No devices found</string>
+    <string name="net_shares">Servers</string>
+    <string name="net_no_shares">No servers yet. Tap “Add server” to configure one.</string>
+    <string name="net_name">Display name</string>
+    <string name="net_host">Host</string>
+    <string name="net_port">Port (optional)</string>
+    <string name="net_path">Path (optional)</string>
+    <string name="net_username">Username</string>
+    <string name="net_password">Password</string>
+    <string name="net_save">Save</string>
+    <string name="net_edit">Edit</string>
+    <string name="net_delete">Delete</string>
+    <string name="net_test">Test connection</string>
+    <string name="net_connect_ok">Connection successful</string>
+    <string name="net_connect_fail">Connection failed: %1$s</string>
+    <string name="net_delete_confirm_title">Remove server</string>
+    <string name="net_delete_confirm_message">Remove “%1$s”?</string>
+    <string name="net_add_from_device">Add</string>
+    <string name="net_download">Download</string>
+    <string name="net_downloading">Downloading</string>
+    <string name="net_download_fail">Download failed</string>
+    <string name="net_download_ask_title">Download file</string>
+    <string name="net_download_ask_message">Download “%1$s” (%2$s)?</string>
+    <string name="net_download_saved">Saved to %1$s</string>
+    <string name="net_delete_files_title">Delete</string>
+    <string name="net_delete_files_message">Delete %1$d selected item(s) from the server?</string>
+    <string name="net_rename_title">Rename</string>
+    <string name="net_uploading">Uploading…</string>
+    <string name="net_upload_fail">Upload failed</string>
+
+    <!-- Categories -->
+    <string name="nav_categories">Categories</string>
+    <string name="cat_recent">Recent</string>
+    <string name="cat_recent_desc">Recently used files</string>
+    <string name="cat_images">Images</string>
+    <string name="cat_images_desc">Photos and pictures</string>
+    <string name="cat_audio">Audio</string>
+    <string name="cat_audio_desc">Music and recordings</string>
+    <string name="cat_videos">Videos</string>
+    <string name="cat_videos_desc">Video files</string>
+    <string name="cat_documents">Documents</string>
+    <string name="cat_apk">Apps</string>
+    <string name="cat_apk_desc">Android install packages</string>
+<string name="install_permission_hint">Allow “Install unknown apps” for Next File in system settings, then tap the APK again.</string>
+<string name="folder_file_count">%1$d files</string>
+    <string name="cat_documents_desc">Documents &amp; office files</string>
+    <string name="cat_code">Code</string>
+    <string name="cat_code_desc">Source &amp; config files: KT, JAVA, PY, JS, JSON, XML, etc.</string>
+    <string name="category_truncated">Showing the first %1$d items</string>
+    <string name="category_sort_title">Sort folders</string>
+    <string name="category_sort_name">Name</string>
+    <string name="category_sort_count">File count</string>
+    <string name="category_sort_date">Newest</string>
+    <string name="cat_ebook">E-Books</string>
+    <string name="cat_ebook_desc">Books, ePubs &amp; comics</string>
+    <string name="cat_archive">Archives</string>
+    <string name="cat_archive_desc">Compressed files: ZIP, RAR, 7Z, etc.</string>
+    <string name="details_title">Details</string>
+    <string name="detail_name">Name</string>
+    <string name="detail_path">Path</string>
+    <string name="detail_duration">Duration</string>
+    <string name="detail_resolution">Resolution</string>
+    <string name="detail_size">Size</string>
+    <string name="detail_modified">Modified</string>
+    <string name="recycle_auto_clear">Items stay in the recycle bin for 90 days, then are permanently deleted automatically.</string>
+    <string name="search_filter_all">All types</string>
+    <string name="search_filter_other">Other</string>
+    <string name="pane_left">Upper pane</string>
+    <string name="pane_right">Lower pane</string>
+    <string name="settings_open_dir">Favorites/search open folders in</string>
+    <string name="settings_single_pane">Single-pane shows</string>
+    <string name="section_preferences">Preferences</string>
+
+
+    <string name="category_sort_size">Size</string>
+    <string name="category_folder_summary">%1$d files · %2$s</string>
+    <string name="detail_camera">Camera</string>
+    <string name="detail_aperture">Aperture</string>
+    <string name="detail_shutter">Shutter</string>
+    <string name="detail_iso">ISO</string>
+    <string name="detail_focal">Focal length</string>
+    <string name="detail_taken">Taken</string>
+    <string name="detail_samplerate">Sample rate</string>
+    <string name="detail_bitrate">Bit rate</string>
+    <string name="detail_channels">Channels</string>
+    <string name="detail_codec">Codec</string>
+    <string name="detail_framerate">Frame rate</string>
+    <string name="detail_rotation">Rotation</string>
+    <string name="search_history">Recent searches</string>
+    <string name="search_clear_history">Clear history</string>
+    <string name="search_clear_confirm_title">Clear search history</string>
+    <string name="search_clear_confirm_msg">All search history will be deleted permanently. Continue?</string>
+    <string name="search_no_history">No search history</string>
+
+
+
+    <!-- Selection -->
+    <string name="action_select_all">Select all</string>
+
+    <string name="action_select_para">Select paragraph</string>
+    <string name="action_select_inverse">Select inverse</string>
+
+    <!-- LocalSend -->
+    <string name="localsend_not_installed">No receiving device found</string>
+
+    <!-- Search -->
+    <string name="nav_search">Search</string>
+    <string name="search_hint">File or folder name</string>
+    <string name="search_go">Search</string>
+    <string name="search_placeholder">Type a keyword to search files and folders</string>
+    <string name="search_no_result">No matches found</string>
+    <string name="search_result_count">%1$d result(s)</string>
+
+    <!-- Background -->
+    <string name="section_background">Background</string>
+    <string name="bg_pick">Choose image</string>
+    <string name="bg_clear">Clear</string>
+    <string name="bg_alpha">Background opacity</string>
+    <string name="bg_set_ok">Background image set</string>
+    <string name="bg_set_fail">Failed to set background image</string>
+    <string name="editor_readonly">Read-only</string>
+    <string name="editor_unsaved_title">Unsaved changes</string>
+    <string name="editor_unsaved_msg">Closing without saving will discard your edits.</string>
+    <string name="editor_discard">Discard</string>
+    <string name="editor_truncated">First 4 MB only</string>
+    <string name="editor_editable">Editable</string>
+    <string name="msg_saved">Saved</string>
+    <string name="msg_save_failed">Save failed</string>
+    <string name="msg_open_failed">Failed to open file</string>
+    <string name="msg_file_missing">File no longer exists</string>
+    <string name="recycle_placeholder">Recycle bin (%1$d items)</string>
+    <string name="recycle_empty_hint">Recycle bin is empty</string>
+    <string name="recycle_empty_title">Empty recycle bin</string>
+    <string name="recycle_empty_confirm">Permanently delete all items in the recycle bin?</string>
+    <string name="recycle_purge_title">Delete permanently</string>
+    <string name="recycle_purge_confirm">Delete "%1$s" permanently?</string>
+    <string name="recycle_restore">Restore</string>
+    <string name="recycle_restore_all">Restore all</string>
+    <string name="recycle_select">Select</string>
+    <string name="recycle_selected">%1$d selected</string>
+    <string name="recycle_restore_confirm">Restore %1$d item(s) to their original location?</string>
+    <string name="msg_restore_partial">Restored %1$d, %2$d failed</string>
+    <string name="recycle_empty">Empty</string>
+    <string name="recycle_ask_title">Delete</string>
+    <string name="recycle_ask_message">Move %1$d item(s) to recycle bin or delete permanently?</string>
+    <string name="recycle_move">Move to recycle bin</string>
+    <string name="delete_permanent">Delete permanently</string>
+    <string name="settings_recycle_bin">Recycle bin</string>
+    <string name="nav_recycle">Recycle bin</string>
+    <string name="transfer_conflict_title">Same name exists</string>
+    <string name="transfer_conflict_message">A file or folder with the same name already exists in the destination. Overwrite it or skip?</string>
+    <string name="transfer_overwrite">Overwrite</string>
+    <string name="transfer_skip">Skip</string>
+    <string name="action_edit">Edit</string>
+    <string name="msg_recycle_ok">Moved to recycle bin</string>
+    <string name="msg_restore_ok">Restored</string>
+    <string name="msg_restore_failed">Restore failed</string>
+    <string name="msg_recycle_emptied">Recycle bin emptied</string>
+    <string name="press_back_again">Press back again to exit</string>
+    <string name="image_slideshow_interval">Slideshow interval</string>
+    <string name="image_slideshow_seconds">seconds</string>
+    <string name="image_slideshow_active">Active</string>
+    <string name="image_unable_preview">Cannot preview this image</string>
+    <string name="settings_index_rebuild">Rebuild index</string>
+    <string name="index_rebuilt">Index rebuilt</string>
+    <string name="index_building">Index is being rebuilt, please wait…</string>
+
+    <string name="settings_clear_cache">Clear cache</string>
+    <string name="cache_confirm_title">Clear cache</string>
+    <string name="cache_confirm_message">Delete the app\'s cache files (image thumbnails, player temp files, etc.)? Your files are not affected.</string>
+    <string name="cache_cleared">Released %1$s</string>
+    <string name="editor_preview">Preview</string>
+    <string name="editor_code">Code</string>
+    <string name="settings_fingerprint">Fingerprint lock</string>
+    <string name="fp_title">Fingerprint verification</string>
+    <string name="fp_subtitle">Verify your fingerprint to open the app</string>
+    <string name="fp_cancel">Cancel</string>
+    <string name="fp_unlock">Unlock</string>
+    <string name="fp_lock_msg">App locked</string>
+    <string name="fp_hint">Unlock with fingerprint to continue</string>
+    <string name="fp_unavailable">Fingerprint unavailable; disable the lock in Settings</string>
+    <string name="action_localsend_send">Send over Wi-Fi</string>
+    <string name="section_localsend">Nearby Transfer</string>
+    <string name="ls_send_title">Nearby send</string>
+    <string name="ls_receive_title">Nearby receive</string>
+    <string name="ls_no_files">No files to send</string>
+    <string name="ls_too_many_files">Only the first %1$d files were added</string>
+    <string name="ls_no_devices">No devices found</string>
+    <string name="ls_no_devices_hint">Tap Scan (top right) to find nearby devices</string>
+    <string name="ls_scan">Scan</string>
+    <string name="ls_files_to_send">%1$d file(s) to send</string>
+    <string name="ls_files_sent">%1$d file(s) sent</string>
+    <string name="ls_sent">Sent %1$d/%2$d</string>
+    <string name="ls_send_failed">Send failed: %1$s</string>
+    <string name="ls_failed">Failed</string>
+    <string name="ls_progress">%1$d/%2$d</string>
+    <string name="ls_accept">Accept</string>
+    <string name="ls_decline">Decline</string>
+    <string name="ls_start">Start</string>
+    <string name="ls_stop">Stop</string>
+    <string name="ls_save_to">Save to: %1$s</string>
+    <string name="ls_listening_on">Listening, waiting for peers…</string>
+    <string name="ls_not_listening">Not receiving</string>
+    <string name="ls_waiting">Waiting for files…</string>
+    <string name="ls_port_busy">Port in use, cannot start</string>
+    <string name="ls_multicast_fail">Multicast init failed; cannot discover devices</string>
+    <string name="ls_err_pin">Peer requires a PIN, which this version cannot enter yet</string>
+    <string name="ls_err_rejected">Peer rejected the transfer</string>
+    <string name="ls_err_busy">Peer is busy with another transfer</string>
+    <string name="ls_err_checksum">Checksum mismatch, file was corrupted</string>
+    <string name="ls_setting_name">Device name</string>
+    <string name="ls_setting_port">Port</string>
+    <string name="ls_setting_dir">Save folder</string>
+    <string name="ls_setting_auto">Auto-accept files</string>
+    <string name="ls_setting_hint">Compatible with the LocalSend v2.2 protocol: devices on the same Wi-Fi are found by multicast, so transfers also work with devices running LocalSend.</string>
+    <string name="ls_listening">Receiving started</string>
+
+    <!-- Backup & restore / photo view -->
+    <string name="section_backup">Backup &amp; restore</string>
+    <string name="backup_export">Export settings</string>
+    <string name="backup_export_desc">Save theme, layout, favorites and network shares to a file</string>
+    <string name="backup_import">Import settings</string>
+    <string name="backup_import_desc">Restore settings from a backup file</string>
+    <string name="backup_note">A passphrase encrypts the network passwords before they are written. Without one they are stored as readable text, so keep the file safe.</string>
+    <string name="backup_pass_label">Passphrase (optional)</string>
+    <string name="backup_pass_export_note">Enter a passphrase to encrypt the network passwords. Leave it empty and they are written in plain text.</string>
+    <string name="backup_pass_import_note">This backup contains %1$d encrypted network password(s). It can only be restored with the exact passphrase used when exporting: a wrong or empty passphrase imports nothing.</string>
+    <string name="backup_pass_label_import">Passphrase (required)</string>
+    <string name="backup_pass_wrong">Import failed: wrong passphrase — nothing was imported</string>
+    <string name="backup_export_ok">Settings exported: %1$d entries, %2$d network password(s) sealed</string>
+    <string name="backup_export_ok_nopass">Settings exported: %1$d entries, no passwords included</string>
+    <string name="backup_export_fail">Export failed</string>
+    <string name="backup_import_ok">Settings imported: %1$d entries, %2$d network shares, %3$d password(s) restored</string>
+    <string name="backup_import_fail">Import failed</string>
+    <string name="backup_invalid">Not a valid Next File backup file</string>
+    <string name="image_mode_photos">Photos</string>
+    <string name="image_mode_albums">Albums</string>
+    <string name="image_mode_cloud">Cloud</string>
+    <string name="photos_today">Today</string>
+    <string name="photos_yesterday">Yesterday</string>
+    <string name="photos_day_count">%1$d photos</string>
+
+    <!-- Editor -->
+    <string name="editor_font_hint">Text size %1$d sp</string>
+
+    <!-- Round 1.32.0: fingerprint lock, system info, LocalSend hub -->
+    <string name="section_security">Security</string>
+    <string name="fp_enable_title">Enable fingerprint lock</string>
+    <string name="fp_enable_msg">You will be asked for your fingerprint or screen lock when the app starts, or when it returns after a longer stay in the background.</string>
+    <string name="fp_disable_title">Disable fingerprint lock</string>
+    <string name="fp_disable_msg">Verify once before turning the lock off, so nobody else can switch it off for you.</string>
+    <string name="fp_no_enroll_title">No fingerprint enrolled</string>
+    <string name="fp_no_enroll">Add a fingerprint or a screen lock in the system settings first, then turn this on.</string>
+    <string name="fp_go_settings">Open settings</string>
+    <string name="fp_failed">Verification failed. Try again.</string>
+    <string name="fp_emergency">Turn off fingerprint lock</string>
+    <string name="nav_system">System info</string>
+    <string name="sys_copy">Copy all</string>
+    <string name="sys_copied">Copied to clipboard</string>
+    <string name="sys_na">Not available</string>
+    <string name="sys_device">Device</string>
+    <string name="sys_brand">Brand</string>
+    <string name="sys_model">Model</string>
+    <string name="sys_device_code">Device / product</string>
+    <string name="sys_hardware">Hardware</string>
+    <string name="sys_system">System</string>
+    <string name="sys_android">Android version</string>
+    <string name="sys_sdk">API level</string>
+    <string name="sys_patch">Security patch</string>
+    <string name="sys_build">Build</string>
+    <string name="sys_kernel">Kernel</string>
+    <string name="sys_uptime">Uptime</string>
+    <string name="sys_cpu">Processor</string>
+    <string name="sys_cpu_model">CPU model</string>
+    <string name="sys_cpu_arch">Architecture</string>
+    <string name="sys_cpu_cores">Cores</string>
+    <string name="sys_cpu_freq">Max clock</string>
+    <string name="sys_memory">Memory</string>
+    <string name="sys_ram_total">Total</string>
+    <string name="sys_ram_used">Used</string>
+    <string name="sys_ram_avail">Available</string>
+    <string name="sys_storage">Storage</string>
+    <string name="sys_storage_internal">App data partition</string>
+    <string name="sys_storage_volume">Volume</string>
+    <string name="sys_battery">Battery</string>
+    <string name="sys_battery_level">Level</string>
+    <string name="sys_battery_status">Status</string>
+    <string name="sys_battery_temp">Temperature</string>
+    <string name="sys_battery_health">Health</string>
+    <string name="sys_battery_tech">Technology</string>
+    <string name="battery_charging">Charging</string>
+    <string name="battery_full">Full</string>
+    <string name="battery_discharging">Discharging</string>
+    <string name="battery_not_charging">Not charging</string>
+    <string name="battery_health_good">Good</string>
+    <string name="battery_health_overheat">Overheating</string>
+    <string name="battery_health_dead">Failed</string>
+    <string name="battery_health_overvoltage">Over voltage</string>
+    <string name="battery_health_cold">Too cold</string>
+    <string name="sys_display">Display</string>
+    <string name="sys_screen_size">Resolution</string>
+    <string name="sys_screen_density">Density</string>
+    <string name="sys_screen_refresh">Refresh rate</string>
+    <string name="sys_network">Network</string>
+    <string name="sys_net_type">Connection</string>
+    <string name="sys_net_none">No connection</string>
+    <string name="sys_net_wifi">Wi-Fi</string>
+    <string name="sys_net_cellular">Mobile data</string>
+    <string name="sys_net_ethernet">Ethernet</string>
+    <string name="sys_net_vpn">VPN</string>
+    <string name="sys_net_other">Other</string>
+    <string name="sys_net_ip">IP address</string>
+    <string name="sys_app">App</string>
+    <string name="sys_app_version">Version</string>
+    <string name="sys_app_package">Package</string>
+    <string name="nav_localsend">Nearby Transfer</string>
+    <string name="ls_hub_hint">Transfer files with nearby devices on the same Wi-Fi, no account needed.</string>
+    <string name="ls_auto_on">Accept automatically</string>
+    <string name="ls_auto_off">Ask before saving</string>
+    <string name="ls_receive">Receive files</string>
+    <string name="ls_receive_desc">Open the receiving page and let nearby devices send to this phone</string>
+    <string name="ls_send">Send files</string>
+    <string name="ls_send_desc">Pick files with the system picker, or select them in the file list first</string>
+    <string name="ls_send_selected">%1$d selected — tap to send</string>
+    <string name="ls_need_selection">Select files in the file list first</string>
+    <string name="ls_receive_hint">Keep the receiving page open while transferring; both devices must be on the same network.</string>
+    <string name="ls_open_settings">Transfer settings</string>
+    <string name="ls_open_fail">Could not open the receiving page</string>
+    <string name="ls_settings_title">Transfer settings</string>
+    <string name="ebook_format_files">%1$d book(s)</string>
+    <string name="code_format_files">%1$d file(s)</string>
+    <string name="editor_search_hint">Find in file</string>
+    <string name="editor_search_result">%1$d/%2$d</string>
+    <string name="editor_search_none">No match</string>
+    <string name="editor_search_prev">Previous match</string>
+    <string name="editor_search_next">Next match</string>
+    <string name="editor_search_close">Close search</string>
+    <string name="ls_sending_to">Sending to %1$s</string>
+    <string name="ls_receiving_from">Receiving from %1$s</string>
+    <string name="ls_bytes_progress">%1$s / %2$s</string>
+    <string name="ls_transfer_speed">%1$s/s</string>
+    <string name="ls_wait_peer">Waiting for the peer to accept…</string>
+    <string name="ls_receive_done">Received %1$d file(s)</string>
+    <string name="ls_send_done">Sent %1$d file(s)</string>
+    <string name="ls_port_bind_failed">Cannot listen on port %1$d (already in use?)</string>
+    <string name="ls_cert_mismatch">Certificate fingerprint mismatch (%1$s); connection aborted</string>
+    <string name="ls_progress_idle">Ready</string>
+    <string name="search_mode_name">Names</string>
+    <string name="search_mode_content">Contents</string>
+    <string name="ft_hint">Search inside files</string>
+    <string name="ft_regex_invalid">Invalid regular expression</string>
+    <string name="ft_search_failed">Search failed, please try again</string>
+    <string name="ft_index_status">%1$d files indexed · %2$s of source files</string>
+    <string name="ft_index_empty">No index yet</string>
+    <string name="ft_index_updated">Updated %1$s</string>
+    <string name="ft_update">Update</string>
+    <string name="ft_rebuild">Rebuild</string>
+    <string name="ft_auto_update">Auto-update</string>
+    <string name="ft_index_building">Building %1$d / %2$d</string>
+    <string name="ft_index_preparing">Preparing…</string>
+    <string name="ft_notif_channel">Full-text index</string>
+    <string name="ft_notif_title">Full-text index</string>
+    <string name="ft_notif_body_reading">Reading %1$d / %2$d</string>
+    <string name="ft_phase_cleaning">Removing outdated entries…</string>
+    <string name="ft_phase_comparing">Comparing files…</string>
+    <string name="ft_phase_cancelling">Stopping…</string>
+    <string name="ft_now_reading">Reading: %1$s</string>
+    <string name="ft_index_slow_hint">With many files the index can take a while</string>
+    <string name="ft_capacity_reached">Storage limit reached — %1$d files are not indexed</string>
+    <string name="ft_index_skipped">Skipped %1$d unreadable files (latest: %2$s)</string>
+    <string name="ft_retry_skipped">Retry</string>
+    <string name="ft_scanning">Scanning the index… %1$d%%</string>
+    <string name="ft_no_text_skipped">Another %1$d documents hold no text (scanned PDFs, picture-only slides)</string>
+    <string name="ft_memory_skipped">Out of memory — %1$d documents skipped this pass (kept as pending; tap Retry to start again)</string>
+    <string name="ft_last_crash">The last index run crashed on: %1$s (%2$s)</string>
+    <string name="ft_index_not_ready">The storage scan has not finished yet, so nothing was indexed. Try again in a moment.</string>
+    <string name="ft_index_write_failed">The index could not be written (storage may be full). Free up space and rebuild.</string>
+    <string name="ft_index_nobody">The index lists files but holds no text, so nothing can be found. Rebuild the index.</string>
+    <string name="ft_notif_off">Notification permission is off — progress will not show in the shade. Tap to enable.</string>
+
+    <string name="transfer_notif_channel">File transfers</string>
+    <string name="transfer_sending">Sending</string>
+    <string name="transfer_receiving">Receiving</string>
+    <string name="ls_history">Transfer history</string>
+    <string name="ls_history_desc">Files sent and received in the last %1$d days</string>
+    <string name="ls_history_keep">Kept for %1$d days, then removed automatically</string>
+    <string name="ls_history_empty">Nothing transferred yet</string>
+    <string name="ls_history_clear">Clear history</string>
+    <string name="ls_history_clear_confirm">Remove every transfer record? The files themselves are not deleted.</string>
+    <string name="ls_history_sent">Sent</string>
+    <string name="ls_history_recv">Received</string>
+    <string name="ls_history_missing">File no longer exists</string>
+    <string name="ft_index_usage">Index database limit %1$s (based on free space)</string>
+    <string name="settings_ft_enabled">Full-text search</string>
+    <string name="settings_ft_enabled_desc">When off, only names are searched and no content index is built.</string>
+    <string name="ft_preview_pick">Pick a hit on the left to read it here.</string>
+    <string name="ft_preview_empty">No previewable text for this file — the index may be out of date.</string>
+    <string name="ft_preview_prev">Previous hit</string>
+    <string name="ft_preview_next">Next hit</string>
+    <string name="ft_hit_position">%1$d / %2$d</string>
+    <string name="ft_result_count">%1$d files matched</string>
+    <string name="ft_result_partial">Showing first %1$d of %2$d matches (results may be incomplete)</string>
+    <string name="ft_no_result">No content matches</string>
+    <string name="ft_index_empty_hint">No index yet. Build it once — new files are added automatically.</string>
+    <string name="ft_placeholder">Enter a keyword to search file contents</string>
+    <string name="ft_line">line %1$d</string>
+    <string name="ft_count_of">%1$d matches</string>
+    <string name="ft_count_of_more">%1$d+ matches</string>
+    <string name="ft_expand">Show all matches</string>
+    <string name="ft_collapse">Hide matches</string>
+    <string name="favorite_tag_frequent">Frequent</string>
+    <string name="favorite_frequent_empty">Favorites you open twice or more appear here automatically</string>
+    <string name="backup_plain_warn">No passphrase — the network passwords will be saved in this file as readable text.</string>
+    <string name="backup_export_ok_plain">Settings exported: %1$d entries, %2$d network password(s) in plain text</string>
+    <string name="ft_mode_exact">Exact</string>
+    <string name="ft_mode_regex">Regex</string>
+    <string name="ft_settings_title">Full-text search settings</string>
+    <string name="ft_status_title">Index status</string>
+    <string name="ft_status_never">No index yet</string>
+    <string name="ft_auto_update_desc">Tops up missing files when the full-text page opens; routine refresh at most once every 24 h, and automatic retries pause after repeated no-progress passes</string>
+    <string name="ft_update_desc">Update tops up files still missing from the index and re-reads new or changed ones.</string>
+    <string name="ft_rebuild_desc">Rebuild clears the index and scans everything again.</string>
+    <string name="ft_rebuild_confirm_title">Rebuild the index?</string>
+    <string name="ft_rebuild_confirm_msg">The current index is deleted and every text and code file is read again. This can take a while.</string>
+    <string name="ft_scope_title">What is indexed</string>
+    <string name="ft_scope_body">Text and code files, plus text-based PDF, Word (.docx), Excel (.xlsx), PowerPoint (.pptx), OpenDocument (.odt) and EPUB books, from the whole device: up to 2 MB per text file and 12 MB per document (8 MB for PDF). The index database is sized from free space, up to 10 GB; once full, remaining files are not indexed. Scanned PDFs and slides made only of pictures have no text layer, so they cannot be searched. A PDF that needs a password to open is skipped as well.</string>
+    <string name="ft_progress_percent">%1$d%%</string>
+    <string name="ft_first_index">Building the index for the first time</string>
+    <string name="ft_update_running">Updating the index</string>
+    <string name="ft_build_now">Build now</string>
+
+    <!-- Photo category settings (hidden / excluded folders, network albums) -->
+    <string name="photo_settings_title">Photo settings</string>
+    <string name="photo_hidden_title">Hidden folders</string>
+    <string name="photo_hidden_desc">Only the Image category skips these folders; the files stay visible in Files and in search.</string>
+    <string name="photo_excluded_title">Excluded folders</string>
+    <string name="photo_excluded_desc">Excluded folders are not indexed at all: their files leave search and every category.</string>
+    <string name="photo_dir_add">Add folder</string>
+    <string name="photo_dir_none">None added yet</string>
+    <string name="photo_dir_remove">Remove</string>
+    <string name="photo_dir_remove_confirm">Exclude</string>
+    <string name="photo_excluded_confirm">Exclude this folder?</string>
+    <string name="photo_excluded_confirm_body">Its files are removed from the index and will not appear in search or in any category. Removing the exclusion later needs a rescan.</string>
+    <string name="photo_rescan">Rescan file index</string>
+    <string name="photo_rescan_desc">Needed to bring back the files of a folder that is no longer excluded.</string>
+    <string name="photo_rescan_running">Scanning...</string>
+    <string name="photo_rescan_done">File index updated</string>
+    <string name="photo_settings_albums">Cloud albums</string>
+    <string name="photo_albums_desc">Folders on a share, browsed from the Image category in cloud albums mode and kept apart from local albums.</string>
+    <string name="photo_albums_off_hint">Turn on cloud albums in Settings first.</string>
+    <string name="photo_album_add">Add cloud album</string>
+    <string name="photo_album_none">No album added yet</string>
+    <string name="photo_album_empty">This album has no images</string>
+    <string name="photo_album_error">Cannot open this album</string>
+    <string name="photo_album_retry">Retry</string>
+    <string name="settings_photo_albums">Cloud albums</string>
+    <string name="settings_photo_albums_desc">When on, the Image category gets a cloud albums mode (set up behind the gear icon).</string>
+    <string name="dir_pick_title">Choose a folder</string>
+    <string name="dir_pick_up">Up one level</string>
+    <string name="dir_pick_empty">No sub-folders</string>
+    <string name="dir_pick_here">Use this folder</string>
+
+    <!-- Network album management (own page since 1.34.21) -->
+    <string name="photo_album_edit">Edit album</string>
+    <string name="photo_album_delete_title">Remove album</string>
+    <string name="photo_album_delete_message">Remove %1$s? Only this album entry is removed; the files on the share are untouched.</string>
+    <string name="photo_album_stale">Refresh failed, showing the last list</string>
+    <string name="ft_pending_title">Files not in the index</string>
+    <string name="ft_pending_wait">%1$d waiting to be indexed</string>
+    <string name="ft_pending_excluded">%1$d judged unindexable (reasons below)</string>
+</resources>

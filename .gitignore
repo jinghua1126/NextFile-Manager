@@ -1,6 +1,15 @@
-# Next File
-
-build/
+# Gradle / 构建产物
 .gradle/
+build/
+app/build/
 local.properties
-*.apk
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# 备份与临时
+*.bak
+*.bak-*
+build_stale_*/

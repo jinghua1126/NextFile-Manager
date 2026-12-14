@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Launch-window skeleton, landscape: the two panes sit side by side. Same
+    colour resources as the portrait variant; no text and no icons.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="640dp"
+    android:height="360dp"
+    android:viewportWidth="640"
+    android:viewportHeight="360">
+
+    <path android:fillColor="@color/splash_background"
+        android:pathData="M0,0H640V360H0Z" />
+
+    <path android:fillColor="@color/skeleton_bar"
+        android:pathData="M0,0H640V48H0Z M0,328H640V360H0Z" />
+
+    <path android:fillColor="@color/skeleton_split"
+        android:pathData="M318,48H321V328H318Z" />
+
+    <path android:fillColor="@color/skeleton_block"
+        android:pathData="M16,64H36V84H16Z M16,100H36V120H16Z M16,136H36V156H16Z M16,172H36V192H16Z M336,64H356V84H336Z M336,100H356V120H336Z M336,136H356V156H336Z M336,172H356V192H336Z" />
+
+    <path android:fillColor="@color/skeleton_line"
+        android:pathData="M16,18H112V28H16Z M48,70H160V78H48Z M48,106H142V114H48Z M48,142H172V150H48Z M48,178H136V186H48Z M368,70H480V78H368Z M368,106H462V114H368Z M368,142H492V150H368Z M368,178H456V186H368Z" />
+</vector>

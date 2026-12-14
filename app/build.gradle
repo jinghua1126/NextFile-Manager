@@ -1,0 +1,104 @@
+plugins {
+    id "com.android.application"
+    id "org.jetbrains.kotlin.android"
+}
+
+android {
+    namespace = "com.nextfile.manager"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.nextfile.manager"
+        minSdk = 24
+        targetSdk = 34
+        versionCode = 216
+        versionName = "1.39.19"
+        vectorDrawables {
+            useSupportLibrary = true
+        }
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        debug {
+            // The debug APK used to ship unshrunk: 13 dex / 70 MB and no
+            // baseline profile, all of which ART has to open before the first
+            // frame while the flat launch window is on screen. Shrink only
+            // (no obfuscation, no optimisation) so reflection keeps working.
+            minifyEnabled = true
+            shrinkResources = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+        release {
+            minifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        compose = true
+    }
+    composeOptions {
+        kotlinCompilerExtensionVersion = "1.5.8"
+    }
+    packaging {
+        resources {
+            excludes += "/META-INF/{AL2.0,LGPL2.1}"
+        }
+    }
+}
+
+dependencies {
+    implementation "androidx.core:core-ktx:1.12.0"
+    implementation "androidx.appcompat:appcompat:1.6.1"
+    implementation "androidx.activity:activity-compose:1.8.2"
+    implementation "androidx.lifecycle:lifecycle-runtime-ktx:2.7.0"
+    implementation "androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0"
+
+    implementation platform("androidx.compose:compose-bom:2024.06.00")
+    implementation "androidx.compose.ui:ui"
+    implementation "androidx.compose.ui:ui-graphics"
+    implementation "androidx.compose.ui:ui-tooling-preview"
+    implementation "androidx.compose.material3:material3"
+    implementation "androidx.compose.material:material-icons-extended"
+    implementation "androidx.navigation:navigation-compose:2.7.7"
+    implementation "androidx.biometric:biometric:1.1.0"
+
+    implementation "androidx.media3:media3-exoplayer:1.4.1"
+    implementation "androidx.media3:media3-ui:1.4.1"
+    implementation "androidx.media3:media3-common:1.4.1"
+    implementation "androidx.media3:media3-datasource-okhttp:1.4.1"
+    implementation "com.squareup.okhttp3:okhttp:4.12.0"
+
+    implementation "io.coil-kt:coil-compose:2.5.0"
+    // Animated GIF / WebP decoders. Coil keeps them out of the core artifact;
+    // without this every animated picture showed its first frame only.
+    implementation "io.coil-kt:coil-gif:2.5.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3"
+    implementation "com.google.code.gson:gson:2.10.1"
+    implementation "androidx.exifinterface:exifinterface:1.3.7"
+
+    implementation "eu.agno3.jcifs:jcifs-ng:2.1.9"
+    implementation "commons-net:commons-net:3.10.0"
+
+    // No ui-tooling in the shipped debug APK: its PreviewActivity and preview
+    // machinery are Compose tooling, never used at runtime.
+
+    androidTestImplementation "androidx.test:runner:1.5.2"
+    androidTestImplementation "androidx.test:core:1.5.0"
+    androidTestImplementation "androidx.test.ext:junit:1.1.5"
+    androidTestImplementation platform("androidx.compose:compose-bom:2024.02.01")
+    androidTestImplementation "androidx.compose.ui:ui-test-junit4"
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Launcher icon plate. Never theme-dependent: the adaptive icon always
+         sits on the same navy so the glyph keeps its contrast on the home
+         screen, whatever the device is set to. -->
+    <color name="ic_launcher_background">#121A30</color>
+
+    <!-- Launch window background (the app draws no splash artwork). This one
+         *does* follow the device theme (see values-night/colors.xml): a light
+         device must not be greeted by a black launch window. The value is the
+         light pane colour, so the hand-off to the first Compose frame is a
+         no-op and the app looks like it opens instantly. -->
+    <color name="splash_background">#F5F7FB</color>
+
+    <!-- Launch skeleton (drawable/launch_skeleton.xml). Outline only: these
+         are plate colours, not UI text, so no string resources are involved. -->
+    <color name="skeleton_bar">#E4EAF4</color>
+    <color name="skeleton_line">#DCE3EE</color>
+    <color name="skeleton_block">#CBD6E8</color>
+    <color name="skeleton_split">#C5CFE0</color>
+</resources>

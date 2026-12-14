@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Adaptive-icon background: a deep blue vertical gradient instead of the flat
+  near-black #121A30. The foreground artwork is tuned for a dark bed, so the
+  background stays dark enough for the wordmark to keep glowing, while no longer
+  reading as "a black square" on a light wallpaper.
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:angle="270"
+        android:endColor="#243C69"
+        android:startColor="#4272B6" />
+</shape>
