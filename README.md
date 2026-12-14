@@ -51,9 +51,11 @@
 
 ## 下载安装
 
-当前版本 **1.39.19**：[下载 NextFile-1.39.19.apk](https://github.com/jinghua1126/NextFile-Manager/releases/download/v1.39.19/NextFile-1.39.19.apk)（11.1 MB）
+当前版本 **1.39.19**：[下载 NextFile-1.39.19.apk](https://github.com/jinghua1126/NextFile-Manager/releases/download/v1.39.19/NextFile-1.39.19.apk)（8.3 MB）
 
 也可以到 [Releases](https://github.com/jinghua1126/NextFile-Manager/releases) 页面自己挑版本，文件名都是 `NextFile-<版本号>.apk`。
+
+安装包用项目自己的发布证书签名，以后的新版本可以直接覆盖安装升级，不用卸载。
 
 首次打开会引导你授予「所有文件访问」权限，不给的话看不到文件。
 
