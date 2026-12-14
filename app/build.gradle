@@ -3,6 +3,14 @@ plugins {
     id "org.jetbrains.kotlin.android"
 }
 
+// 发布签名：keystore.properties 放在工程根目录，不进版本库。
+// 没有这个文件时 release 仍可构建，只是不签名（产出 unsigned）。
+def keystorePropsFile = rootProject.file("keystore.properties")
+def keystoreProps = new Properties()
+if (keystorePropsFile.exists()) {
+    keystorePropsFile.withInputStream { keystoreProps.load(it) }
+}
+
 android {
     namespace = "com.nextfile.manager"
     compileSdk = 34
@@ -19,6 +27,17 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    signingConfigs {
+        release {
+            if (keystorePropsFile.exists()) {
+                storeFile = file(keystoreProps["storeFile"])
+                storePassword = keystoreProps["storePassword"]
+                keyAlias = keystoreProps["keyAlias"]
+                keyPassword = keystoreProps["keyPassword"]
+            }
+        }
+    }
+
     buildTypes {
         debug {
             // The debug APK used to ship unshrunk: 13 dex / 70 MB and no
@@ -33,7 +52,13 @@ android {
             )
         }
         release {
-            minifyEnabled = false
+            if (keystorePropsFile.exists()) {
+                signingConfig = signingConfigs.release
+            }
+            // 和 debug 用同一套 shrink 配置：这条分支是真机验证过的，
+            // 正式版只是换成发布证书、关掉 debuggable。
+            minifyEnabled = true
+            shrinkResources = false
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
