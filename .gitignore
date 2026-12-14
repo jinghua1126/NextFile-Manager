@@ -1,0 +1,6 @@
+# Next File
+
+build/
+.gradle/
+local.properties
+*.apk
