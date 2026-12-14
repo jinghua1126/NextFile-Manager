@@ -78,6 +78,6 @@ Kotlin 源码是独立写的，没有移植第三方应用的代码；图标来�
 
 如果你用着顺手，愿意的话可以扫码请我喝杯咖啡，金额随意。
 
-![支付宝收款码](https://image.zzay1126.top/i/2026/12/14/nsrxg9.webp)
+<img src="https://image.zzay1126.top/i/2026/12/14/nsrxg9.webp" alt="支付宝收款码" width="240">
 
 不打赏也完全不影响使用，功能都开着。
